@@ -52,8 +52,8 @@ export function ShopPage({
 
     if (catQuery) {
       setSelectedCategory(catQuery);
-    } else if (catQuery === null && !urlSearch) {
-      // If navigating directly without query params, keep existing or default to all
+    } else {
+      setSelectedCategory("all");
     }
 
     if (urlSearch !== null && urlSearch !== undefined) {

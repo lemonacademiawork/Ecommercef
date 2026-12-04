@@ -370,10 +370,10 @@ export function LandingPage({
               </h2>
             </div>
             <button
-              onClick={() => navigate("shop", "07d3dfde-8e1b-46bc-9536-16854323021e")}
+              onClick={() => navigate("shop")}
               className="hidden sm:flex items-center gap-1 text-primary font-semibold text-sm hover:gap-2 transition-all cursor-pointer"
             >
-              See All Ready Made Kits <ArrowRight className="w-4 h-4" />
+              See All Products <ArrowRight className="w-4 h-4" />
             </button>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
@@ -389,13 +389,13 @@ export function LandingPage({
             ))}
           </div>
 
-          {/* Redirect button to dedicated Ready Made Kits shop page */}
+          {/* Redirect button to shop page with all products and no pre-applied filter */}
           <div className="mt-8 text-center flex justify-center">
             <button
-              onClick={() => navigate("shop", "07d3dfde-8e1b-46bc-9536-16854323021e")}
+              onClick={() => navigate("shop")}
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-primary text-primary font-semibold text-sm hover:bg-primary hover:text-white transition-all cursor-pointer shadow-sm"
             >
-              See All Ready Made Kits <ArrowRight className="w-4 h-4" />
+              See All Products <ArrowRight className="w-4 h-4" />
             </button>
           </div>
         </div>
